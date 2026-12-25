@@ -32,3 +32,9 @@ test("logger writes to the console", () => {
   expect(spy).toHaveBeenCalledWith("Hi");
   spy.mockRestore();
 });
+test("handles async errors", async () => {
+  const fetchUser = jest.fn().mockRejectedValue(new Error("User not found"));
+
+  await expect(getUserName(1, fetchUser))
+    .rejects.toThrow("User not found");
+});
