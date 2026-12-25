@@ -1,4 +1,4 @@
-const { add, isEven, divide, getUserName, logger, greet } = require("../src/app");
+const { add, isEven, divide, getUserName, logger, greet } = require("../src/function")
 
 // Basic unit tests
 test("adds two numbers", () => expect(add(2, 3)).toBe(5));
