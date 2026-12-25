@@ -25,3 +25,10 @@ test("greet logs a message", () => {
   expect(spy).toHaveBeenCalledWith("Hello, Sara");
   spy.mockRestore();
 });
+
+test("logger writes to the console", () => {
+  const spy = jest.spyOn(console, "log").mockImplementation(() => {});
+  logger.log("Hi");
+  expect(spy).toHaveBeenCalledWith("Hi");
+  spy.mockRestore();
+});
