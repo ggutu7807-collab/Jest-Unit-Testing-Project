@@ -1,0 +1,13 @@
+function calculateAverage(a, b, c) {
+    return (a + b + c) / 3;
+}
+
+function checkResult(mark) {
+    return mark >= 50 ? "Pass" : "Fail";
+}
+
+function getStudentName(name) {
+    return name.toUpperCase();
+}
+
+module.exports = { calculateAverage, checkResult, getStudentName };
